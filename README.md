@@ -84,5 +84,6 @@ This app uses the unauthenticated GitHub API, which is limited to **60 requests 
 
 -----
 
-*Contributions welcome\!*
+*Contributions welcome — feel free to open issues or create PRs to add features or fixes.*
+
 
