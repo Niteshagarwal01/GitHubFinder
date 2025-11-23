@@ -1,4 +1,5 @@
 # GitHub Finder — Project Guide(Build#2)
+<img width="2816" height="1536" alt="Gemini_Generated_Image_b3yshmb3yshmb3ys" src="https://github.com/user-attachments/assets/9949fc27-7447-4bdb-8a5c-6a8923c6ea35" />
 
 A responsive web application that fetches and displays GitHub user profiles and their latest repositories using the GitHub Public API.
 
